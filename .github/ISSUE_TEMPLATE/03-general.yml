@@ -1,0 +1,16 @@
+name: General issue
+description: Ask a question, share feedback, or report anything else.
+title: "[General]: "
+labels: []
+assignees:
+  - Master3307
+
+body:
+  - type: textarea
+    id: message
+    attributes:
+      label: What's on your mind?
+      description: Ask a question, share feedback, or describe the issue.
+      placeholder: Tell us what you need...
+    validations:
+      required: true

@@ -1,0 +1,57 @@
+name: Bug report
+description: Tell us about something broken or behaving unexpectedly.
+title: "[Bug]: "
+labels:
+  - bug
+assignees:
+  - Master3307
+
+body:
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options:
+        - Windows
+        - Linux (Proton)
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: bug
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected instead.
+      placeholder: I expected ... but instead ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Tell us the steps, if you know them.
+      placeholder: |
+        1. Go to the merchant in ...
+        2. Click ...
+        3. See the problem
+    validations:
+      required: false
+
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Paste `BepInEx/LogOutput.log` from the game folder. If the file doesn't exist, BepInEx isn't running; tell us that instead.
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else? (optional)
+      description: Add screenshots, other mods you use, or other context.
+    validations:
+      required: false

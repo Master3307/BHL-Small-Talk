@@ -1,0 +1,23 @@
+{
+  "name": "Small Talk",
+  "description": "People notice what you wear, and tell you what they think of it.",
+  "author": "MrKoby07",
+  "homepage": "https://github.com/Master3307/BHL-Small-Talk",
+  "license": "MIT",
+  "updates": "https://github.com/Master3307/BHL-Small-Talk",
+  "needs": [
+    {
+      "guid": "de.mrkoby07.bhl.library",
+      "name": "Library",
+      "link": "https://github.com/Master3307/BHL-Library"
+    }
+  ],
+  "worksWith": [
+    {
+      "guid": "de.mrkoby07.bhl.outfits",
+      "name": "NPC Outfits",
+      "link": "https://github.com/Master3307/BHL-NPC-Outfits",
+      "about": "Clothes that people have the most to say about."
+    }
+  ]
+}
