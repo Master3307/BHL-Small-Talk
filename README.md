@@ -34,7 +34,7 @@ To remove the mod, use the mod manager or delete the file. Your saves keep worki
 - **[All mods](https://github.com/Master3307/BHL-Mod-List)**: every mod for the game, with pictures of what they do
 - **[Mod Manager](https://github.com/Master3307/BHL-Mod-Manager)**: install, update and set up mods inside the game
 - **[Library](https://github.com/Master3307/BHL-Library)**: the shared engine behind the mods
-- **[Modding guide](https://github.com/Master3307/BHL-Modding-Guide)**: make your own mod, with templates
+- **[Modding guide](https://bhl-modding-guide.master3307.org)**: play with mods or make your own, step by step
 
 <h2>🔨・Build</h2>
 

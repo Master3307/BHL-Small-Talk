@@ -6,7 +6,7 @@ using BepInEx.Configuration;
 using HarmonyLib;
 
 /// <summary>Whoever you talk to first says something about what you wear, if it is worth a word.</summary>
-[BepInPlugin(Guid, "BHL Small Talk", "0.1.0")]
+[BepInPlugin(Guid, "BHL Small Talk", "1.0.0")]
 [BepInDependency(Library.Guid)]
 public class TalkPlugin : BaseUnityPlugin
 {
