@@ -29,6 +29,13 @@ Change them in [BHL Mod Manager](https://github.com/Master3307/BHL-Mod-Manager),
 
 To remove the mod, use the mod manager or delete the file. Your saves keep working.
 
+<h2>🧩・More</h2>
+
+- **[All mods](https://github.com/Master3307/BHL-Mod-List)**: every mod for the game, with pictures of what they do
+- **[Mod Manager](https://github.com/Master3307/BHL-Mod-Manager)**: install, update and set up mods inside the game
+- **[Library](https://github.com/Master3307/BHL-Library)**: the shared engine behind the mods
+- **[Modding guide](https://github.com/Master3307/BHL-Modding-Guide)**: make your own mod, with templates
+
 <h2>🔨・Build</h2>
 
 With the [.NET SDK](https://dotnet.microsoft.com/download) installed, and the folder of [BHL Library](https://github.com/Master3307/BHL-Library) next to this one:
